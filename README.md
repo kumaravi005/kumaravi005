@@ -52,8 +52,8 @@
 
 ## 🧠 About Me
 
-* 🎓 2nd Year B.Tech CSE Student
-* 💻 C, C++, Python Developer
+* 🎓 3rd Year B.Tech CSE Student
+* 💻 Java, C, C++, Python Developer
 * 🌱 Learning DBMS & Backend Development
 * 🤖 Interested in Robotics & Hackathons
 * 🤝 Open for Internships & Collaboration
