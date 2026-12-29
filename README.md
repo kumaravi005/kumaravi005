@@ -1,73 +1,96 @@
-<!-- 🔥 Animated Gradient Name -->
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=+Avinash+Kumar;⚡+Future+Full+Stack+Developer;🤖+Backend+%7C+DBMS+%7C+Embedded+Systems" />
-</h1>
+<!-- Profile Header -->
 
-<!-- 🌈 Multi Color Animated Lines -->
+<h1 align="center">Hi, I'm Avinash Kumar 👋</h1>
+
+<h3 align="center">AI/ML Developer • Full-Stack Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=500&color=FF0080&center=true&vCenter=true&width=700&lines=Code.+Learn.+Build."/>
-  <br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=500&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer"/>
-  <br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=500&color=FFD700&center=true&vCenter=true&width=700&lines=Backend+%7C+DBMS+Explorer"/>
-  <br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=500&color=00FF7F&center=true&vCenter=true&width=700&lines=Embedded+Systems+%26+Robotics+Enthusiast"/>
-  <br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=500&color=8A2BE2&center=true&vCenter=true&width=700&lines=Open+to+Internships+🚀"/>
+  Third-Year B.Tech CSE (Artificial Intelligence & Machine Learning)<br/>
+  Building practical AI solutions and end-to-end software applications.
 </p>
 
-<!-- 🌊 Animated Wave Banner -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00F7FF&height=120&section=header"/>
-</p>
-
-<!-- 🐍 Snake Contribution Animation -->
-
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
-
----
-## 🌐 Socials: [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/avinash-kumar-72110632b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:avinash922472@gmail.com)
-# 💻 Tech Stack: ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-## 🚀 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kumaravi005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="180"/>
-  <img src="https://streak-stats.demolab.com?user=kumaravi005&theme=tokyonight&hide_border=true&background=0D1117" height="180"/>
-</p>
-
----
-## 📊 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kumaravi005&theme=tokyo-night&bg_color=0D1117&hide_border=true"/>
+  <a href="https://www.linkedin.com/in/avinash-kumar-72110632b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:avinash922472@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/kumaravi005/avinash-portfolio"><img alt="Portfolio repository" src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img alt="Open to internships" src="https://img.shields.io/badge/Open_to_Internships-16803C?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🧠 About Me
+## About Me
 
-* 🎓 3rd Year B.Tech CSE Student
-* 💻 Java, C, C++, Python Developer
-* 🌱 Learning DBMS & Backend Development
-* 🤖 Interested in Robotics & Hackathons
-* 🤝 Open for Internships & Collaboration
+I'm a third-year computer science student specializing in Artificial Intelligence and Machine Learning. I enjoy turning real-world problems into practical software, exploring the complete journey from data and models to usable applications.
+
+- **AI/ML:** Applied machine learning, computer vision and retrieval-augmented generation (RAG).
+- **Software engineering:** Full-stack applications, backend APIs and databases.
+- **Currently exploring:** Data structures, model evaluation, deployment and robotics.
+- **Open to:** Internships, open-source contributions and technical collaborations.
+
+## Featured Projects
+
+| Project | What it does | Technology |
+| --- | --- | --- |
+| [**Clinical Assessment & AI Backend**](https://github.com/kumaravi005/SIH_ML) | Research-oriented clinical text extraction, structured assessments, explainability and REST API integration. | Python · NLP · REST API |
+| [**CreditIQ — Credit Risk Assessment**](https://github.com/kumaravi005/credit_risk_assessment) | Educational end-to-end ML application for exploring credit risk prediction and model calibration. | XGBoost · Scikit-learn · FastAPI |
+| [**Medical Chatbot**](https://github.com/kumaravi005/Medical-Chatbot) | RAG-based prototype for retrieving relevant medical information from documents. | LangChain · FAISS · Mistral · Streamlit |
+| [**Smart Question Paper Generator**](https://github.com/kumaravi005/Smart_Que_gen) | Offline-first question paper creation, OCR, editing, preview and document export. | React · TypeScript · IndexedDB |
+| [**Fruit Disease Detection**](https://github.com/kumaravi005/Fruit-Disease-Detection) | Deep learning experimentation for image-based fruit disease detection. | Python · PyTorch · Jupyter |
+| [**DSA Journey**](https://github.com/kumaravi005/DSA-Journey) | Data structures, algorithms and problem-solving practice. | C++ |
+
+## Technical Skills
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**AI / ML & Generative AI**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1F77B4?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Web Development & Backend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Databases & Developer Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+
+## Current Focus
+
+- Building end-to-end AI/ML projects with reproducible evaluations.
+- Strengthening data structures, algorithms and problem-solving skills.
+- Exploring intelligent systems, computer vision and robotics.
+- Improving backend architecture, testing and deployment.
 
 ---
-
-## 🔥 Profile Views Counter
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kumaravi005&label=Profile%20Views&color=0e75b6&style=flat"/>
+  <b>Learn continuously. Build thoughtfully. Solve real problems.</b>
+  <br/>
+  <a href="https://www.linkedin.com/in/avinash-kumar-72110632b/">Let's connect on LinkedIn</a>
+  · <a href="mailto:avinash922472@gmail.com">Get in touch</a>
 </p>
 
----
-
-## ⚡ Fun Fact
-
-💡 I turn coffee into code ☕ → 💻
